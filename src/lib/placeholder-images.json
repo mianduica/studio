@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo-a",
+      "description": "Logo for a technology company called QuantumLeap",
+      "imageUrl": "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwY29tcGFueXxlbnwwfHx8fDE3NjM5NjkzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech company"
+    },
+    {
+      "id": "logo-b",
+      "description": "Logo for a finance company called Apex Financial",
+      "imageUrl": "https://images.unsplash.com/photo-1706086699518-ebc67759cdcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NjM5NzU3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "finance logo"
+    },
+    {
+      "id": "logo-c",
+      "description": "Logo for a startup called InnovateNow",
+      "imageUrl": "https://images.unsplash.com/photo-1669633971142-99954984ca8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGFydHVwJTIwbG9nb3xlbnwwfHx8fDE3NjM5MTE1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "startup logo"
+    }
+  ]
 }
